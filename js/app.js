@@ -85,3 +85,7 @@ const side2 = 4
 // a^2 + b^2 = c^2
 const hypotenuse = Math.sqrt(side1**2 + side2**2 )
 console.log(hypotenuse);
+const secondsInput = 111
+const minutesOutput = Math.floor(secondsInput/60)
+const secondsOutput = secondsInput%60
+console.log(minutesOutput + " minute(s) and " + secondsOutput + " seconds");
