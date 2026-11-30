@@ -69,4 +69,19 @@ const number2 = 4
 let result = number1/number2
 console.log(result);
 console.log(number1%number2)
-
+const radius = 2
+let areaOfCircle = Math.PI * radius ** 2
+console.log(areaOfCircle);
+// A = PIr^2
+const x = 11
+const y = -x
+console.log(y)
+const weight = 70
+const height = 1.82
+const BMI = weight / height ** 2
+console.log(BMI)
+const side1 = 3
+const side2 = 4
+// a^2 + b^2 = c^2
+const hypotenuse = Math.sqrt(side1**2 + side2**2 )
+console.log(hypotenuse);
