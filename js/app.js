@@ -89,3 +89,9 @@ const secondsInput = 111
 const minutesOutput = Math.floor(secondsInput/60)
 const secondsOutput = secondsInput%60
 console.log(minutesOutput + " minute(s) and " + secondsOutput + " seconds");
+let hasCucumber = true;
+let hasCheese = true
+let hasRoastBeef = true
+let hasToast = true
+let isGoodSandwich = hasCucumber && hasRoastBeef && hasCheese && hasToast;
+console.log(isGoodSandwich);
