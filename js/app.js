@@ -55,7 +55,18 @@ bank += income;
 console.log(bank);
 console.log();
 console.log(10%3);
-let seconds = 130
-let minutes = seconds/60
-console.log(minutes);
-console.log(130%60)
+
+
+let kmhInput = 72
+let msOutput;
+msOutput = kmhInput/3.6
+console.log(msOutput);
+let minutes = 3
+let second = minutes * 60
+console.log(second);
+const number1 = 11
+const number2 = 4
+let result = number1/number2
+console.log(result);
+console.log(number1%number2)
+

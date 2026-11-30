@@ -6,6 +6,7 @@
   <component name="ChangeListManager">
     <list default="true" id="4218c7a2-b4d6-412c-ab97-bd54e748e854" name="Changes" comment="added some math stuff for operators">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/js/app.js" beforeDir="false" afterPath="$PROJECT_DIR$/js/app.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -15,111 +16,111 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "TimArn98"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;TimArn98&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/TimArn98/JSAssignment2026.git",
-    "accountId": "c86e4d9b-f009-41c8-8ea4-4f87ee788d66"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/TimArn98/JSAssignment2026.git&quot;,
+    &quot;accountId&quot;: &quot;c86e4d9b-f009-41c8-8ea4-4f87ee788d66&quot;
   }
-}]]></component>
+}</component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
       <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.0000469950555269" />
-      <entry key="S5" value="1.043309129982556" />
-      <entry key="S10" value="1.6106284512830547" />
-      <entry key="S30" value="6.104964577584479" />
-      <entry key="S60" value="10.209887526598383" />
-      <entry key="M2" value="13.491918992573066" />
-      <entry key="M5" value="17.656880969323833" />
-      <entry key="M10" value="28.86677257546523" />
-      <entry key="M15" value="41.72833490462484" />
-      <entry key="M30" value="72.44336962428031" />
-      <entry key="H1" value="117.82483112266677" />
-      <entry key="H2" value="178.367875045238" />
-      <entry key="H4" value="235.87337135749286" />
-      <entry key="D1" value="310.7894702415081" />
-      <entry key="W1" value="327.1525083379561" />
+      <entry key="MS500" value="1.0003283692375813" />
+      <entry key="S2" value="1.2188201970030725" />
+      <entry key="S5" value="2.3785422083350003" />
+      <entry key="S10" value="3.8709873536764117" />
+      <entry key="S30" value="7.588705528504394" />
+      <entry key="S60" value="12.647190310285227" />
+      <entry key="M2" value="22.431096824390412" />
+      <entry key="M5" value="40.194839854629656" />
+      <entry key="M10" value="57.965651359394876" />
+      <entry key="M15" value="73.12734802753401" />
+      <entry key="M30" value="107.26825295766174" />
+      <entry key="H1" value="155.4344327345755" />
+      <entry key="H2" value="218.32121353577728" />
+      <entry key="H4" value="277.971001621303" />
+      <entry key="D1" value="355.9478471608914" />
+      <entry key="W1" value="373.02630095972785" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
       <entry key="MS500" value="0.0" />
-      <entry key="S2" value="1.609247896652543E-238" />
-      <entry key="S5" value="7.632190117127315E-96" />
-      <entry key="S10" value="2.762641878197416E-48" />
-      <entry key="S30" value="1.4049216792773943E-16" />
-      <entry key="S60" value="1.2264857545707251E-8" />
-      <entry key="M2" value="1.2932942616843748E-4" />
-      <entry key="M5" value="0.04003772613896184" />
-      <entry key="M10" value="0.3037016024042476" />
-      <entry key="M15" value="0.6240128477166843" />
-      <entry key="M30" value="1.358436334075036" />
-      <entry key="H1" value="2.190992265523878" />
-      <entry key="H2" value="3.056216119461527" />
-      <entry key="H4" value="3.805694422418573" />
-      <entry key="D1" value="4.756923440096741" />
-      <entry key="W1" value="4.963962493819081" />
+      <entry key="S2" value="1.8012607530062324E-285" />
+      <entry key="S5" value="1.2654081713387206E-114" />
+      <entry key="S10" value="1.124903629792253E-57" />
+      <entry key="S30" value="1.0413155566545977E-19" />
+      <entry key="S60" value="3.339086190908526E-10" />
+      <entry key="M2" value="2.1339287333317784E-5" />
+      <entry key="M5" value="0.01947432568897273" />
+      <entry key="M10" value="0.21180860284514708" />
+      <entry key="M15" value="0.4907472479614718" />
+      <entry key="M30" value="1.2046793330212595" />
+      <entry key="H1" value="2.0632741153494116" />
+      <entry key="H2" value="2.9658016651429837" />
+      <entry key="H4" value="3.7489783730449635" />
+      <entry key="D1" value="4.7450340362873815" />
+      <entry key="W1" value="4.962188181612064" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="2.818066600755158E-18" />
-      <entry key="MS500" value="3.0902260594977516E-4" />
-      <entry key="S2" value="0.13261365356518662" />
-      <entry key="S5" value="0.48125399319436285" />
-      <entry key="S10" value="1.231600936256012" />
-      <entry key="S30" value="5.887324302884451" />
-      <entry key="S60" value="10.071806711592977" />
-      <entry key="M2" value="13.412659328911092" />
-      <entry key="M5" value="17.66017842179017" />
-      <entry key="M10" value="29.14569777693775" />
-      <entry key="M15" value="42.331002125527974" />
-      <entry key="M30" value="73.78518955781303" />
-      <entry key="H1" value="120.0028113248838" />
-      <entry key="H2" value="181.41436596254863" />
-      <entry key="H4" value="239.6726669868" />
-      <entry key="D1" value="315.5449929836513" />
-      <entry key="W1" value="332.1162602904459" />
+      <entry key="MS100" value="1.331910059538151E-7" />
+      <entry key="MS500" value="0.04221033425930647" />
+      <entry key="S2" value="0.6076327726017268" />
+      <entry key="S5" value="1.9150512048624524" />
+      <entry key="S10" value="3.4861568544226906" />
+      <entry key="S30" value="7.375614040057666" />
+      <entry key="S60" value="12.509710916009425" />
+      <entry key="M2" value="22.33172347857354" />
+      <entry key="M5" value="40.15085487850199" />
+      <entry key="M10" value="58.13439286723239" />
+      <entry key="M15" value="73.5833262576788" />
+      <entry key="M30" value="108.44877379591006" />
+      <entry key="H1" value="157.48062645881913" />
+      <entry key="H2" value="221.27513445527788" />
+      <entry key="H4" value="281.71244735067745" />
+      <entry key="D1" value="360.69127806709776" />
+      <entry key="W1" value="377.98824923005293" />
     </decayedShown>
   </component>
   <component name="ProblemsViewState">
     <option name="selectedTabId" value="CurrentFile" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 7,
-  "fromUser": false
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 7,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3MajSm8Ytp7KBjoBYLtMR5761wc" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "Node.js.app.js.executor": "Run",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "main",
-    "ignore.virus.scanning.warn.message": "true",
-    "javascript.preferred.runtime.type.id": "node",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_interpreter_path": "C:/Users/timot/AppData/Roaming/JetBrains/WebStorm2026.3/node/versions/26.13.1/node",
-    "nodejs_package_manager_path": "npm"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Node.js.app.js.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_interpreter_path&quot;: &quot;C:/Users/timot/AppData/Roaming/JetBrains/WebStorm2026.3/node/versions/26.13.1/node&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;
   }
-}]]></component>
+}</component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-WS-263.7307.202" />
+        <option value="bundled-js-predefined-d6986cc7102b-56aff7b04f6f-JavaScript-WS-263.7307.348" />
       </set>
     </attachedChunks>
   </component>
@@ -131,6 +132,7 @@
       <option name="presentableId" value="Default" />
       <updated>1795595574780</updated>
       <workItem from="1795595576119" duration="11667000" />
+      <workItem from="1796026872573" duration="706000" />
     </task>
     <task id="LOCAL-00001" summary="Hello worlds console log">
       <option name="closed" value="true" />
